@@ -3,16 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#A5889F">
 <title>Montserrat XV | Invytia Premium</title>
 <script src="https://cdn.tailwindcss.com"></script>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@200;400;600&family=Great+Vibes&family=Cinzel:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@200;400;600&family=Dancing+Script:wght@500;600;700&family=Cinzel:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--verde:#0F4C3A;--noche:#06241B;--jade:#2E7D62;--bruma:#E3EFE8;--champ:#F3E9D2;--marfil:#FBF7EC;--texto:#12372B;--oro:#D4AF37;--oro-c:#F6E27A;--oro-o:#8F6F1A}
+:root{--morado:#4A2545;--noche:#2A1228;--malva:#A5889F;--bruma:#F0E9EF;--champ:#F3E6F1;--marfil:#FBF8FB;--texto:#3E1F3B;--oro:#A5889F;--oro-c:#E9D3E6;--oro-o:#7A5578}
 *{-webkit-tap-highlight-color:transparent}
 body{font-family:'Montserrat',sans-serif;background:var(--marfil);color:var(--texto);margin:0;overflow-x:hidden}
-.font-name{font-family:'Playfair Display',serif}.font-cursive{font-family:'Great Vibes',cursive}.font-cinzel{font-family:'Cinzel',serif}
+.font-name{font-family:'Playfair Display',serif}.font-cursive{font-family:'Dancing Script',cursive;font-weight:600}.font-cinzel{font-family:'Cinzel',serif}
 h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
-.gold-text{background:linear-gradient(110deg,#8a6d1f 0%,#f6e27a 22%,#d4af37 42%,#fff6c4 52%,#b8902a 72%,#f6e27a 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shine 5s linear infinite;display:inline-block;padding:.16em .3em .22em;line-height:1.3;max-width:100%}
+.gold-text{background:linear-gradient(110deg,#6b4a69 0%,#d9b8d5 22%,#a5889f 42%,#fff 52%,#8e6c8c 72%,#e9d3e6 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shine 5s linear infinite;display:inline-block;padding:.16em .3em .22em;line-height:1.3;max-width:100%}
 @keyframes shine{to{background-position:-250% 0}}
 .gold-line{height:1px;background:linear-gradient(90deg,transparent,var(--oro),transparent);position:relative;overflow:hidden}
 .gold-line::after{content:"";position:absolute;top:0;bottom:0;width:30%;background:linear-gradient(90deg,transparent,#fff,transparent);animation:sweep 3s ease-in-out infinite}
@@ -20,39 +21,39 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
 #glitter{position:fixed;inset:0;width:100%;height:100%;z-index:150;pointer-events:none}
 @keyframes spin{to{transform:rotate(360deg)}}
 /* sobre */
-#opening-overlay{background:radial-gradient(circle at 20% 15%,rgba(212,175,55,.2),transparent 40%),radial-gradient(circle at 85% 80%,rgba(46,125,98,.4),transparent 45%),linear-gradient(160deg,#0c3a2c,#06241B 60%,#0F4C3A);transition:opacity 1.2s,transform 1.2s}
+#opening-overlay{background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.8),transparent 40%),radial-gradient(circle at 85% 80%,rgba(165,136,159,.3),transparent 45%),linear-gradient(160deg,#F6F1F5,#EADFE8 60%,#E3D4E0);transition:opacity 1.2s,transform 1.2s}
 #opening-overlay.leaving{opacity:0;transform:scale(1.15)}
-.halo{position:absolute;width:520px;height:520px;border-radius:50%;background:conic-gradient(from 0deg,transparent,rgba(246,226,122,.25),transparent 30%,rgba(46,125,98,.4),transparent 60%,rgba(246,226,122,.2),transparent);filter:blur(14px);animation:spin 18s linear infinite}
+.halo{position:absolute;width:520px;height:520px;border-radius:50%;background:conic-gradient(from 0deg,transparent,rgba(165,136,159,.25),transparent 30%,rgba(233,211,230,.6),transparent 60%,rgba(165,136,159,.2),transparent);filter:blur(14px);animation:spin 18s linear infinite}
 #envelope-wrapper{perspective:1200px;position:relative;z-index:60;animation:floaty 4s ease-in-out infinite}
 #envelope-wrapper.open{animation:none}
 @keyframes floaty{50%{transform:translateY(-10px)}}
-#envelope{width:330px;height:230px;position:relative;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}
-.env-back{position:absolute;inset:0;border-radius:10px;background:linear-gradient(145deg,#1d6b52,#0d4333)}
-.env-letter{position:absolute;left:6%;right:6%;top:6%;bottom:4%;z-index:2;border-radius:6px;background:linear-gradient(160deg,#fffdf8,#f3ead4);border:1px solid rgba(212,175,55,.7);box-shadow:inset 0 0 0 5px #fffdf8,inset 0 0 0 6px rgba(212,175,55,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transition:transform 1.1s cubic-bezier(.3,.9,.3,1) .55s}
+#envelope{width:330px;height:230px;position:relative;filter:drop-shadow(0 25px 35px rgba(74,37,69,.3))}
+.env-back{position:absolute;inset:0;border-radius:10px;background:linear-gradient(145deg,#9a7c94,#7d5f78)}
+.env-letter{position:absolute;left:6%;right:6%;top:6%;bottom:4%;z-index:2;border-radius:6px;background:linear-gradient(160deg,#fff,#f6eef5);border:1px solid rgba(165,136,159,.7);box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 6px rgba(165,136,159,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transition:transform 1.1s cubic-bezier(.3,.9,.3,1) .55s}
 .open .env-letter{transform:translateY(-120px)}
-.env-front{position:absolute;inset:0;z-index:3;border-radius:10px;background:linear-gradient(160deg,#2a8a69,#13553f);clip-path:polygon(0 0,50% 53%,100% 0,100% 100%,0 100%)}
-.env-front::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.25) 50%,transparent 60%);background-size:250% 100%;animation:sheen 3.5s ease-in-out infinite}
+.env-front{position:absolute;inset:0;z-index:3;border-radius:10px;background:linear-gradient(160deg,#fff,#f3eaf2);clip-path:polygon(0 0,50% 53%,100% 0,100% 100%,0 100%)}
+.env-front::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(165,136,159,.18) 50%,transparent 60%);background-size:250% 100%;animation:sheen 3.5s ease-in-out infinite}
 @keyframes sheen{from{background-position:150% 0}to{background-position:-100% 0}}
-.env-flap{position:absolute;inset:0;z-index:4;transform-origin:top center;background:linear-gradient(180deg,#3a9c7a,#1b6b52);clip-path:polygon(0 0,100% 0,50% 53%);transition:transform .9s cubic-bezier(.4,0,.2,1)}
+.env-flap{position:absolute;inset:0;z-index:4;transform-origin:top center;background:linear-gradient(180deg,#ad91a7,#A5889F);clip-path:polygon(0 0,100% 0,50% 53%);transition:transform .9s cubic-bezier(.4,0,.2,1)}
 .open .env-flap{transform:rotateX(180deg);z-index:1}
-.env-seal{position:absolute;left:50%;top:53%;width:74px;height:74px;margin:-37px 0 0 -37px;z-index:6;border-radius:50%;cursor:pointer;border:0;background:radial-gradient(circle at 32% 28%,#fff3b0,#d4af37 45%,#8a6d1f);display:flex;align-items:center;justify-content:center;font-family:'Cinzel',serif;font-weight:800;font-size:24px;color:#4a3608;animation:pulse 2s ease-in-out infinite;transition:transform .5s,opacity .5s}
-@keyframes pulse{0%,100%{box-shadow:0 8px 20px rgba(0,0,0,.4),0 0 0 0 rgba(246,226,122,.6)}50%{box-shadow:0 8px 20px rgba(0,0,0,.4),0 0 0 16px rgba(246,226,122,0)}}
+.env-seal{position:absolute;left:50%;top:53%;width:74px;height:74px;margin:-37px 0 0 -37px;z-index:6;border-radius:50%;cursor:pointer;border:0;background:radial-gradient(circle at 32% 28%,#f7ecf5,#a5889f 50%,#5e3b5a);display:flex;align-items:center;justify-content:center;font-family:'Cinzel',serif;font-weight:800;font-size:24px;color:#fff;animation:pulse 2s ease-in-out infinite;transition:transform .5s,opacity .5s}
+@keyframes pulse{0%,100%{box-shadow:0 8px 20px rgba(74,37,69,.35),0 0 0 0 rgba(165,136,159,.6)}50%{box-shadow:0 8px 20px rgba(74,37,69,.35),0 0 0 16px rgba(165,136,159,0)}}
 .open .env-seal{transform:scale(0) rotate(90deg);opacity:0;animation:none}
 .tap-hint{animation:blink 1.8s ease-in-out infinite}
 @keyframes blink{50%{opacity:1}0%,100%{opacity:.35}}
 /* hero */
-.hero{background:radial-gradient(ellipse at 50% 30%,#14634c 0%,#0a3427 45%,#06241B 100%)}
-.rays{position:absolute;left:50%;top:42%;width:160vmax;height:160vmax;margin:-80vmax 0 0 -80vmax;background:repeating-conic-gradient(from 0deg,rgba(246,226,122,.08) 0 4deg,transparent 4deg 14deg);-webkit-mask-image:radial-gradient(circle,#000,transparent 45%);mask-image:radial-gradient(circle,#000,transparent 45%);animation:spin 90s linear infinite}
+.hero{background:radial-gradient(ellipse at 50% 30%,#6b3f68 0%,#40213d 45%,#2A1228 100%)}
+.rays{position:absolute;left:50%;top:42%;width:160vmax;height:160vmax;margin:-80vmax 0 0 -80vmax;background:repeating-conic-gradient(from 0deg,rgba(233,211,230,.08) 0 4deg,transparent 4deg 14deg);-webkit-mask-image:radial-gradient(circle,#000,transparent 45%);mask-image:radial-gradient(circle,#000,transparent 45%);animation:spin 90s linear infinite}
 .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5;animation:drift 14s ease-in-out infinite alternate}
 @keyframes drift{to{transform:translate(40px,-30px) scale(1.2)}}
-.ring{position:absolute;left:50%;top:42%;border-radius:50%;border:1px dashed rgba(212,175,55,.45);animation:spinc 60s linear infinite}
+.ring{position:absolute;left:50%;top:42%;border-radius:50%;border:1px dashed rgba(233,211,230,.45);animation:spinc 60s linear infinite}
 @keyframes spinc{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
-.xv-mark{font-family:'Cinzel',serif;font-weight:800;line-height:.9;letter-spacing:.04em;font-size:clamp(7rem,34vw,15rem);padding:.05em .12em .08em;filter:drop-shadow(0 6px 28px rgba(212,175,55,.5));animation:shine 5s linear infinite,breathe 5s ease-in-out infinite}
+.xv-mark{font-family:'Cinzel',serif;font-weight:800;line-height:.9;letter-spacing:.04em;font-size:clamp(7rem,34vw,15rem);padding:.05em .12em .08em;filter:drop-shadow(0 6px 28px rgba(233,211,230,.5));animation:shine 5s linear infinite,breathe 5s ease-in-out infinite}
 @keyframes breathe{50%{transform:scale(1.03)}}
 .hero-in{opacity:0;transform:translateY(24px) scale(.96);filter:blur(6px)}
 .show-content .hero-in{animation:heroIn 1.4s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes heroIn{to{opacity:1;transform:none;filter:none}}
-.star-shoot{position:absolute;width:120px;height:2px;background:linear-gradient(90deg,transparent,#fff6c4);opacity:0;transform:rotate(-30deg);animation:shoot 6s ease-in infinite}
+.star-shoot{position:absolute;width:120px;height:2px;background:linear-gradient(90deg,transparent,#fff);opacity:0;transform:rotate(-30deg);animation:shoot 6s ease-in infinite}
 @keyframes shoot{0%{opacity:0;transform:translate(0,0) rotate(-30deg)}5%{opacity:1}20%{opacity:0;transform:translate(-320px,185px) rotate(-30deg)}100%{opacity:0}}
 .scroll-dot{animation:sd 1.8s ease-in-out infinite}
 @keyframes sd{to{transform:translateY(14px);opacity:0}}
@@ -64,47 +65,48 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
 [data-a=zoom]{transform:scale(.8)}[data-a=blur]{filter:blur(14px);transform:scale(1.06)}
 [data-a].on{opacity:1;transform:none;filter:none}
 #main-content{opacity:0;transition:opacity 1.5s}.show-content{opacity:1!important}
-.cd-box{background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(212,175,55,.55);backdrop-filter:blur(6px);box-shadow:0 0 24px rgba(212,175,55,.15)}
-.frame-gold{border:1px solid rgba(212,175,55,.55);outline:1px solid rgba(212,175,55,.25);outline-offset:8px}
+.cd-box{background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(233,211,230,.55);backdrop-filter:blur(6px);box-shadow:0 0 24px rgba(233,211,230,.15)}
+.frame-gold{border:1px solid rgba(165,136,159,.6);outline:1px solid rgba(165,136,159,.3);outline-offset:8px}
 .shimmer{position:relative;overflow:hidden}
 .shimmer::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.55) 50%,transparent 60%);background-size:250% 100%;animation:sheen 5s ease-in-out infinite;pointer-events:none}
 /* fotos */
 .photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;user-select:none;-webkit-user-drag:none}
-.photo-arch{width:min(78vw,300px);aspect-ratio:3/4;margin:0 auto 2.5rem;overflow:hidden;border-radius:999px 999px 24px 24px;padding:8px;background:linear-gradient(145deg,#fff3b0,#d4af37 50%,#9c7a1b);box-shadow:0 25px 50px rgba(0,0,0,.45),0 0 40px rgba(212,175,55,.25)}
+.photo-arch{width:min(78vw,300px);aspect-ratio:3/4;margin:0 auto 2.5rem;overflow:hidden;border-radius:999px 999px 24px 24px;padding:8px;background:linear-gradient(145deg,#f7ecf5,#a5889f 50%,#7a5578);box-shadow:0 25px 50px rgba(0,0,0,.45),0 0 40px rgba(233,211,230,.25)}
 .photo-arch .photo{border-radius:999px 999px 18px 18px}
-.photo-wide{position:relative;width:100%;padding:3.5rem 1.25rem;display:flex;justify-content:center;background:var(--bg,#0F4C3A)}
-.photo-tall{position:relative;width:min(100%,420px);aspect-ratio:3/4;padding:6px;border-radius:30px;background:linear-gradient(145deg,#fff3b0,#d4af37 50%,#9c7a1b);box-shadow:0 25px 50px rgba(0,0,0,.4),0 0 40px rgba(212,175,55,.22)}
+.photo-wide{position:relative;width:100%;padding:3.5rem 1.25rem;display:flex;justify-content:center;background:var(--bg,#4A2545)}
+.photo-tall{position:relative;width:min(100%,420px);aspect-ratio:3/4;padding:6px;border-radius:30px;background:linear-gradient(145deg,#f7ecf5,#a5889f 50%,#7a5578);box-shadow:0 25px 50px rgba(0,0,0,.4),0 0 40px rgba(165,136,159,.25)}
 .photo-tall.arch{border-radius:999px 999px 30px 30px}
-.photo-tall .box{position:relative;width:100%;height:100%;overflow:hidden;border-radius:24px;background:#0F4C3A}
+.photo-tall .box{position:relative;width:100%;height:100%;overflow:hidden;border-radius:24px;background:#4A2545}
 .photo-tall.arch .box{border-radius:999px 999px 24px 24px}
 .photo-tall .photo{position:absolute;left:0;top:-8%;height:116%;will-change:transform}
-.photo-tall .cap{position:absolute;left:0;right:0;bottom:0;z-index:3;text-align:center;padding:4rem 0 1.2rem;background:linear-gradient(0deg,rgba(4,26,20,.8),transparent);pointer-events:none}
-.photo-oval{aspect-ratio:3/5;border-radius:999px;padding:5px;overflow:hidden;background:linear-gradient(145deg,#fff3b0,#d4af37 50%,#9c7a1b);box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 30px rgba(212,175,55,.2)}
+.photo-tall .cap{position:absolute;left:0;right:0;bottom:0;z-index:3;text-align:center;padding:4rem 0 1.2rem;background:linear-gradient(0deg,rgba(32,12,30,.8),transparent);pointer-events:none}
+.photo-oval{aspect-ratio:3/5;border-radius:999px;padding:5px;overflow:hidden;background:linear-gradient(145deg,#f7ecf5,#a5889f 50%,#7a5578);box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 30px rgba(165,136,159,.25)}
 .photo-oval .photo{border-radius:999px;transition:transform 1.2s}.photo-oval:hover .photo{transform:scale(1.08)}
-.polaroid{background:#fffdf8;padding:10px 10px 34px;border:1px solid rgba(212,175,55,.6);box-shadow:0 18px 35px rgba(6,36,27,.3);width:100%;max-width:230px;aspect-ratio:4/5;transition:transform .5s}
+.polaroid{background:#fff;padding:10px 10px 34px;border:1px solid rgba(165,136,159,.6);box-shadow:0 18px 35px rgba(42,18,40,.3);width:100%;max-width:230px;aspect-ratio:4/5;transition:transform .5s}
 .polaroid.left{transform:rotate(-5deg)}.polaroid.right{transform:rotate(4deg) translateY(28px)}
 .polaroid.left.on{transform:rotate(-5deg)}.polaroid:hover{transform:rotate(0) scale(1.04)!important}
-.photo-round{width:120px;height:160px;margin:0 auto 1.25rem;border-radius:999px;padding:4px;overflow:hidden;background:linear-gradient(145deg,#fff3b0,#d4af37 50%,#9c7a1b);box-shadow:0 10px 24px rgba(6,36,27,.3)}
+.photo-round{width:120px;height:160px;margin:0 auto 1.25rem;border-radius:999px;padding:4px;overflow:hidden;background:linear-gradient(145deg,#f7ecf5,#a5889f 50%,#7a5578);box-shadow:0 10px 24px rgba(42,18,40,.3)}
 .photo-round .photo{border-radius:999px}
 /* calendario */
-.cal{background:#fff;border:1px solid rgba(212,175,55,.5);box-shadow:0 20px 50px rgba(6,36,27,.15)}
+.cal{background:#fff;border:1px solid rgba(165,136,159,.5);box-shadow:0 20px 50px rgba(42,18,40,.15)}
 .cal-day{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:13px;border-radius:50%}
-.cal-day.event{color:#3a2a05;font-weight:700;background:radial-gradient(circle at 30% 30%,#fff3b0,#d4af37 60%,#9c7a1b);animation:ev 2s infinite}
-@keyframes ev{0%{box-shadow:0 0 0 0 rgba(212,175,55,.6)}100%{box-shadow:0 0 0 14px rgba(212,175,55,0)}}
+.cal-day.event{color:#fff;font-weight:700;background:radial-gradient(circle at 30% 30%,#d9b8d5,#a5889f 60%,#6b4a69);animation:ev 2s infinite}
+@keyframes ev{0%{box-shadow:0 0 0 0 rgba(165,136,159,.6)}100%{box-shadow:0 0 0 14px rgba(165,136,159,0)}}
 .map-frame{width:100%;height:220px;border:0}
-.btn-gold{background:linear-gradient(120deg,#9c7a1b,#f6e27a 50%,#b8902a);background-size:200% 100%;color:#3a2a05;transition:background-position .6s,transform .3s}
+.btn-gold{background:linear-gradient(120deg,#7a5578,#d9b8d5 50%,#8e6c8c);background-size:200% 100%;color:#2A1228;transition:background-position .6s,transform .3s}
 .btn-gold:hover{background-position:100% 0;transform:translateY(-2px)}
+.swatch{display:inline-block;width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.7);box-shadow:0 4px 10px rgba(0,0,0,.3)}
 /* PASE */
 #pase{display:none;position:relative;max-width:340px;margin:0 auto 2rem;filter:drop-shadow(0 18px 30px rgba(0,0,0,.4))}
-#pase .ticket{position:relative;padding:26px 22px 22px;text-align:center;color:var(--texto);background:linear-gradient(160deg,#fffdf6,#f3e9d2);-webkit-mask:radial-gradient(circle 13px at 0 64%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% 64%,#0000 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 13px at 0 64%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% 64%,#0000 98%,#000) right/51% 100% no-repeat;border-radius:18px;overflow:hidden}
-#pase .ticket::before{content:"";position:absolute;inset:8px;border:1px solid rgba(212,175,55,.8);border-radius:12px;pointer-events:none}
-#pase .perf{border-top:2px dashed rgba(143,111,26,.5);margin:16px -6px 14px}
+#pase .ticket{position:relative;padding:26px 22px 22px;text-align:center;color:var(--texto);background:linear-gradient(160deg,#fff,#f3e6f1);-webkit-mask:radial-gradient(circle 13px at 0 64%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% 64%,#0000 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 13px at 0 64%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% 64%,#0000 98%,#000) right/51% 100% no-repeat;border-radius:18px;overflow:hidden}
+#pase .ticket::before{content:"";position:absolute;inset:8px;border:1px solid rgba(165,136,159,.8);border-radius:12px;pointer-events:none}
+#pase .perf{border-top:2px dashed rgba(122,85,120,.5);margin:16px -6px 14px}
 #pase .num{font-family:'Cinzel',serif;font-weight:800;font-size:5rem;line-height:1}
 #pase.show{display:block;animation:paseIn 1.2s cubic-bezier(.2,.9,.3,1.2) both}
 @keyframes paseIn{from{opacity:0;transform:translateY(40px) rotateX(40deg) scale(.9)}}
-#music-control{position:fixed;bottom:22px;right:22px;z-index:200;padding:12px 22px;background:rgba(6,36,27,.9);color:var(--oro-c);border-radius:50px;display:none;align-items:center;gap:8px;box-shadow:0 10px 25px rgba(0,0,0,.25);cursor:pointer;font-size:10px;font-weight:600;letter-spacing:2px;border:1px solid var(--oro)}
-.inp{width:100%;padding:1rem;margin-bottom:1rem;border-radius:1rem;outline:none;background:rgba(15,76,58,.06);border:1px solid rgba(15,76,58,.3);color:var(--texto)}
-.inp:focus{border-color:var(--oro);box-shadow:0 0 0 3px rgba(212,175,55,.25)}
+#music-control{position:fixed;bottom:22px;right:22px;z-index:200;padding:12px 22px;background:rgba(42,18,40,.9);color:var(--oro-c);border-radius:50px;display:none;align-items:center;gap:8px;box-shadow:0 10px 25px rgba(0,0,0,.25);cursor:pointer;font-size:10px;font-weight:600;letter-spacing:2px;border:1px solid var(--oro)}
+.inp{width:100%;padding:1rem;margin-bottom:1rem;border-radius:1rem;outline:none;background:rgba(74,37,69,.06);border:1px solid rgba(74,37,69,.3);color:var(--texto)}
+.inp:focus{border-color:var(--oro);box-shadow:0 0 0 3px rgba(165,136,159,.3)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -116,9 +118,9 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
 <!-- SOBRE -->
 <div id="opening-overlay" class="fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden">
   <div class="halo"></div>
-  <svg class="absolute sparkle" style="top:14%;left:10%;width:30px;color:#f6e27a" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
-  <svg class="absolute sparkle" style="top:24%;right:12%;width:44px;color:rgba(246,226,122,.6);animation-delay:-1s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
-  <svg class="absolute sparkle" style="bottom:16%;right:14%;width:34px;color:#f6e27a;animation-delay:-1.6s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+  <svg class="absolute sparkle" style="top:14%;left:10%;width:30px;color:#A5889F" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+  <svg class="absolute sparkle" style="top:24%;right:12%;width:44px;color:rgba(165,136,159,.6);animation-delay:-1s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+  <svg class="absolute sparkle" style="bottom:16%;right:14%;width:34px;color:#A5889F;animation-delay:-1.6s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
   <p class="font-cursive text-3xl gold-text mb-10 relative z-10">Tienes una invitación</p>
   <div id="envelope-wrapper"><div id="envelope">
     <div class="env-back"></div>
@@ -131,7 +133,7 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
     <div class="env-front"></div><div class="env-flap"></div>
     <button class="env-seal" onclick="iniciarApertura()" aria-label="Abrir invitación">M</button>
   </div></div>
-  <p id="tap-hint" class="tap-hint mt-14 text-[10px] tracking-[.35em] relative z-10" style="color:var(--oro-c)">TOCA EL SELLO PARA ABRIR</p>
+  <p id="tap-hint" class="tap-hint mt-14 text-[10px] tracking-[.35em] relative z-10" style="color:var(--oro-o)">TOCA EL SELLO PARA ABRIR</p>
 </div>
 
 <main id="main-content" class="hidden relative">
@@ -141,34 +143,34 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
   <div class="rays"></div>
   <div class="ring" style="width:min(88vw,520px);height:min(88vw,520px)"></div>
   <div class="ring" style="width:min(112vw,700px);height:min(112vw,700px);animation-direction:reverse;animation-duration:80s;border-style:dotted"></div>
-  <div class="blob" style="width:340px;height:340px;background:#2E7D62;top:-60px;left:-80px"></div>
-  <div class="blob" style="width:300px;height:300px;background:#d4af37;opacity:.22;bottom:-40px;right:-60px;animation-delay:-5s"></div>
+  <div class="blob" style="width:340px;height:340px;background:#A5889F;top:-60px;left:-80px"></div>
+  <div class="blob" style="width:300px;height:300px;background:#E9D3E6;opacity:.22;bottom:-40px;right:-60px;animation-delay:-5s"></div>
   <span class="star-shoot" style="top:8%;right:10%"></span><span class="star-shoot" style="top:30%;right:-5%;animation-delay:2.5s"></span><span class="star-shoot" style="top:5%;right:40%;animation-delay:4.2s"></span>
-  <svg class="absolute sparkle" style="top:12%;left:12%;width:26px;color:#f6e27a" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
-  <svg class="absolute sparkle" style="bottom:24%;left:8%;width:32px;color:rgba(227,239,232,.9);animation-delay:-.6s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
-  <svg class="absolute sparkle" style="bottom:30%;right:14%;width:22px;color:#f6e27a;animation-delay:-1.8s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+  <svg class="absolute sparkle" style="top:12%;left:12%;width:26px;color:#E9D3E6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+  <svg class="absolute sparkle" style="bottom:24%;left:8%;width:32px;color:rgba(240,233,239,.9);animation-delay:-.6s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+  <svg class="absolute sparkle" style="bottom:30%;right:14%;width:22px;color:#E9D3E6;animation-delay:-1.8s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
   <div class="relative z-10 flex flex-col items-center" style="margin-top:-4vh">
     <p class="hero-in font-cinzel text-[11px] md:text-sm tracking-[.5em] mb-2" style="color:var(--oro-c);animation-delay:.2s">MIS</p>
     <h1 class="hero-in xv-mark gold-text" style="animation-delay:.5s,0s">XV</h1>
     <p class="hero-in font-cinzel text-[11px] md:text-sm tracking-[.6em] -mt-1 mb-3" style="color:var(--oro-c);animation-delay:.9s">AÑOS</p>
-    <h2 class="hero-in font-cursive gold-text" style="font-size:clamp(3.6rem,17vw,8rem);line-height:1.35;animation-delay:1.2s">Montserrat</h2>
+    <h2 class="hero-in font-cursive gold-text" style="font-size:clamp(3.4rem,16vw,7.5rem);line-height:1.35;animation-delay:1.2s">Montserrat</h2>
     <div class="hero-in gold-line w-48 md:w-72 my-6" style="animation-delay:1.6s"></div>
-    <p class="hero-in font-name italic text-lg md:text-2xl tracking-wide" style="color:#e9f3ed;animation-delay:1.8s">Domingo 20 de diciembre de 2026</p>
+    <p class="hero-in font-name italic text-lg md:text-2xl tracking-wide" style="color:#f6eef5;animation-delay:1.8s">Domingo 20 de diciembre de 2026</p>
   </div>
   <div class="hero-in absolute bottom-8 inset-x-0 flex justify-center" style="animation-delay:2.4s">
     <div class="flex flex-col items-center gap-2"><span class="text-[9px] tracking-[.4em] pl-[.4em]" style="color:var(--oro-c)">DESLIZA</span>
-    <div class="w-5 h-8 rounded-full flex justify-center pt-1.5" style="border:1px solid var(--oro)"><span class="scroll-dot block w-1 h-1.5 rounded-full" style="background:var(--oro-c)"></span></div></div>
+    <div class="w-5 h-8 rounded-full flex justify-center pt-1.5" style="border:1px solid var(--oro-c)"><span class="scroll-dot block w-1 h-1.5 rounded-full" style="background:var(--oro-c)"></span></div></div>
   </div>
 </section>
 
 <!-- FOTO 1 + MENSAJE + CUENTA ATRÁS -->
-<section class="py-20 px-5 text-center relative overflow-hidden" style="background:linear-gradient(180deg,#06241B,#0F4C3A)">
-  <svg class="absolute sparkle" style="top:8%;left:12%;width:22px;color:#f6e27a" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
-  <svg class="absolute sparkle" style="bottom:10%;right:10%;width:30px;color:rgba(246,226,122,.7);animation-delay:-1.2s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+<section class="py-20 px-5 text-center relative overflow-hidden" style="background:linear-gradient(180deg,#2A1228,#4A2545)">
+  <svg class="absolute sparkle" style="top:8%;left:12%;width:22px;color:#E9D3E6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+  <svg class="absolute sparkle" style="bottom:10%;right:10%;width:30px;color:rgba(233,211,230,.7);animation-delay:-1.2s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
   <div class="photo-arch relative z-10 shimmer" data-a="zoom"><img src="assets/1.jpg" alt="Montserrat" class="photo" loading="lazy"></div>
   <div class="max-w-xl mx-auto relative z-10" data-a="blur">
     <p class="font-cursive text-4xl md:text-5xl gold-text mb-5">Un sueño hecho fiesta</p>
-    <p class="font-name italic leading-relaxed text-base md:text-lg" style="color:#e3efe8">Hay momentos inolvidables que se atesoran en el corazón para siempre.<br>Gracias por ser parte de mi historia.</p>
+    <p class="font-name italic leading-relaxed text-base md:text-lg" style="color:#f0e9ef">Hay momentos inolvidables que se atesoran en el corazón para siempre.<br>Gracias por ser parte de mi historia.</p>
   </div>
   <div id="countdown" class="flex justify-center gap-3 md:gap-6 mt-12 relative z-10">
     <div data-a="up" style="--d:.0s" class="cd-box flex flex-col items-center justify-center rounded-2xl w-[72px] h-24 md:w-24 md:h-28"><span id="days" class="font-name text-3xl md:text-4xl font-bold text-white">00</span><span class="text-[9px] uppercase tracking-widest mt-1 font-semibold" style="color:var(--oro-c)">Días</span></div>
@@ -179,25 +181,25 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
 </section>
 
 <!-- FOTO 2 -->
-<div class="photo-wide" style="--bg:#0F4C3A"><div class="photo-tall" data-a="blur"><div class="box"><img src="assets/2.jpg" alt="Montserrat" class="photo" loading="lazy"></div></div></div>
+<div class="photo-wide" style="--bg:#4A2545"><div class="photo-tall" data-a="blur"><div class="box"><img src="assets/2.jpg" alt="Montserrat" class="photo" loading="lazy"></div></div></div>
 
 <!-- PADRES Y PADRINOS -->
-<section class="py-20 px-6 text-center relative overflow-hidden" style="background:linear-gradient(180deg,#0F4C3A 0%,#E3EFE8 18%,#FBF7EC 100%)">
+<section class="py-20 px-6 text-center relative overflow-hidden" style="background:linear-gradient(180deg,#4A2545 0%,#F0E9EF 18%,#FBF8FB 100%)">
   <div class="max-w-2xl mx-auto py-14 px-6 relative z-10 frame-gold rounded-[2rem] bg-white/70 mt-8" data-a="zoom">
     <p class="uppercase tracking-[.3em] text-[11px] font-semibold mb-6 opacity-70">Con la bendición de mis padres</p>
     <h3 class="font-cursive text-4xl md:text-5xl gold-text" data-a="left" style="--d:.2s">Ilithya Aglae Pérez Olivas</h3>
-    <p class="font-cursive text-3xl my-1" style="color:var(--jade)">&amp;</p>
+    <p class="font-cursive text-3xl my-1" style="color:var(--malva)">&amp;</p>
     <h3 class="font-cursive text-4xl md:text-5xl gold-text" data-a="right" style="--d:.4s">Roberto Beltrán Mendoza</h3>
     <div class="gold-line w-40 mx-auto my-10"></div>
     <p class="uppercase tracking-[.3em] text-[11px] font-semibold mb-6 opacity-70">Y de mis padrinos</p>
     <h3 class="font-cursive text-3xl md:text-4xl gold-text" data-a="left" style="--d:.2s">Itzel Jazmin Jacobo Parra</h3>
-    <p class="font-cursive text-2xl my-1" style="color:var(--jade)">&amp;</p>
+    <p class="font-cursive text-2xl my-1" style="color:var(--malva)">&amp;</p>
     <h3 class="font-cursive text-3xl md:text-4xl gold-text" data-a="right" style="--d:.4s">Mario Enrique Pérez Olivas</h3>
   </div>
 </section>
 
 <!-- FECHA + CALENDARIO -->
-<section class="py-20 px-6 text-center relative overflow-hidden" style="background:linear-gradient(180deg,#FBF7EC,#E3EFE8)">
+<section class="py-20 px-6 text-center relative overflow-hidden" style="background:linear-gradient(180deg,#FBF8FB,#F0E9EF)">
   <div class="relative z-10" data-a="up">
     <p class="font-cinzel text-xs tracking-[.5em] mb-3" style="color:var(--oro-o)">RESERVA LA FECHA</p>
     <h2 class="font-cinzel gold-text font-bold tracking-[.1em] text-[2.2rem] md:text-6xl">20 DE DICIEMBRE</h2>
@@ -212,7 +214,7 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
 </section>
 
 <!-- FOTOS 3 y 4 -->
-<section class="pt-6 pb-20 px-4 text-center relative overflow-hidden" style="background:#E3EFE8">
+<section class="pt-6 pb-20 px-4 text-center relative overflow-hidden" style="background:#F0E9EF">
   <p class="font-cursive text-4xl gold-text mb-10" data-a="blur">Momentos que atesoro</p>
   <div class="flex justify-center items-start gap-4 md:gap-10 pb-8">
     <div class="polaroid left" data-a="left"><img src="assets/3.jpg" alt="Montserrat" class="photo" loading="lazy"></div>
@@ -221,30 +223,30 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
 </section>
 
 <!-- FOTO 6 (BANDA ANCHA) -->
-<div class="photo-wide" style="--bg:#E3EFE8"><div class="photo-tall arch" data-a="zoom"><div class="box"><img src="assets/6.jpg" alt="Montserrat" class="photo" loading="lazy"></div></div></div>
+<div class="photo-wide" style="--bg:#F0E9EF"><div class="photo-tall arch" data-a="zoom"><div class="box"><img src="assets/6.jpg" alt="Montserrat" class="photo" loading="lazy"></div></div></div>
 
 <!-- UBICACIONES -->
-<section class="py-16 px-4 md:px-8 pb-24" style="background:linear-gradient(180deg,#E3EFE8 0%,#9CC5B2 40%,#2E7D62 75%,#0F4C3A 100%)">
+<section class="py-16 px-4 md:px-8 pb-24" style="background:linear-gradient(180deg,#F0E9EF 0%,#D9C3D6 40%,#A5889F 75%,#4A2545 100%)">
   <div class="flex justify-center w-full mb-10" data-a="blur"><h2 class="font-cursive text-5xl gold-text text-center mx-auto">Dónde celebraremos</h2></div>
   <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
-    <div class="rounded-[2.5rem] overflow-hidden shadow-xl bg-white frame-gold" style="outline-offset:-10px;outline-color:rgba(212,175,55,.15)" data-a="left">
+    <div class="rounded-[2.5rem] overflow-hidden shadow-xl bg-white frame-gold" style="outline-offset:-10px;outline-color:rgba(165,136,159,.2)" data-a="left">
       <img src="assets/ceremonia.jpg" alt="Ceremonia religiosa" class="w-full h-56 object-cover select-none pointer-events-none" onerror="this.remove()">
       <iframe class="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa ceremonia" src="https://www.google.com/maps?q=Catedral+Bas%C3%ADlica+de+Nuestra+Se%C3%B1ora+del+Rosario+Culiac%C3%A1n&output=embed"></iframe>
       <div class="p-8 text-center">
         <p class="font-cinzel text-[10px] tracking-[.4em] mb-2" style="color:var(--oro-o)">CEREMONIA RELIGIOSA</p>
         <h2 class="font-name text-2xl mb-1" style="color:var(--texto)">Catedral Basílica de Nuestra Señora del Rosario</h2>
-        <h3 id="hora-ceremonia" class="font-bold tracking-widest text-lg my-4" style="color:var(--jade)"></h3>
+        <h3 id="hora-ceremonia" class="font-bold tracking-widest text-lg my-4" style="color:var(--oro-o)"></h3>
         <a href="https://www.google.com/maps/search/?api=1&query=Catedral+Bas%C3%ADlica+de+Nuestra+Se%C3%B1ora+del+Rosario+Culiac%C3%A1n" target="_blank" rel="noopener" class="btn-gold inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl text-[10px] tracking-widest font-bold shadow-lg">
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>ABRIR EN GOOGLE MAPS</a>
       </div>
     </div>
-    <div class="rounded-[2.5rem] overflow-hidden shadow-xl bg-white frame-gold" style="outline-offset:-10px;outline-color:rgba(212,175,55,.15)" data-a="right">
+    <div class="rounded-[2.5rem] overflow-hidden shadow-xl bg-white frame-gold" style="outline-offset:-10px;outline-color:rgba(165,136,159,.2)" data-a="right">
       <img src="assets/recepcion.jpg" alt="Recepción" class="w-full h-56 object-cover select-none pointer-events-none" onerror="this.remove()">
       <iframe class="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa recepción" src="https://www.google.com/maps?q=Sal%C3%B3n+Phuket+Culiac%C3%A1n&output=embed"></iframe>
       <div class="p-8 text-center">
         <p class="font-cinzel text-[10px] tracking-[.4em] mb-2" style="color:var(--oro-o)">RECEPCIÓN</p>
         <h2 class="font-name text-2xl mb-1" style="color:var(--texto)">Salón Phuket</h2>
-        <h3 id="hora-recepcion" class="font-bold tracking-widest text-lg my-4" style="color:var(--jade)"></h3>
+        <h3 id="hora-recepcion" class="font-bold tracking-widest text-lg my-4" style="color:var(--oro-o)"></h3>
         <a href="https://maps.app.goo.gl/ggq3nbrM7yre2xJE7?g_st=iw" target="_blank" rel="noopener" class="btn-gold inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl text-[10px] tracking-widest font-bold shadow-lg">
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>ABRIR EN GOOGLE MAPS</a>
       </div>
@@ -253,24 +255,30 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
 </section>
 
 <!-- VESTIMENTA + REGALOS -->
-<section class="py-16 px-6 relative overflow-hidden" style="background:linear-gradient(180deg,#0F4C3A,#06241B)">
+<section class="py-16 px-6 relative overflow-hidden" style="background:linear-gradient(180deg,#4A2545,#2A1228)">
   <div class="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 text-center">
     <div class="p-8 rounded-[2rem] cd-box shimmer" data-a="up">
-      <svg class="mx-auto mb-4 w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="#F6E27A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7a2 2 0 1 0-2-2M12 7v2l9 6a1 1 0 0 1-.6 1.8H3.6A1 1 0 0 1 3 15l9-6"/></svg>
+      <svg class="mx-auto mb-4 w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="#E9D3E6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7a2 2 0 1 0-2-2M12 7v2l9 6a1 1 0 0 1-.6 1.8H3.6A1 1 0 0 1 3 15l9-6"/></svg>
       <p class="font-cinzel text-[10px] tracking-[.4em] mb-2" style="color:var(--oro-c)">CÓDIGO DE VESTIMENTA</p>
       <p class="font-cursive text-4xl text-white">Formal elegante</p>
+      <p class="font-name italic text-sm mt-4" style="color:#f0e9ef">Colores reservados:<br>morado, lila y rosa</p>
+      <div class="flex justify-center gap-3 mt-3">
+        <span class="swatch" style="background:#6B3FA0" title="Morado"></span>
+        <span class="swatch" style="background:#C8A2E0" title="Lila"></span>
+        <span class="swatch" style="background:#F2A7C3" title="Rosa"></span>
+      </div>
     </div>
     <div class="p-8 rounded-[2rem] cd-box shimmer" data-a="up" style="--d:.2s">
-      <svg class="mx-auto mb-4 w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="#F6E27A" stroke-width="1.2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg>
-      <p class="font-cinzel text-[10px] tracking-[.4em] mb-2" style="color:var(--oro-c)">MESA DE REGALOS</p>
-      <p class="font-cursive text-4xl text-white">Lluvia de sobres</p>
+      <svg class="mx-auto mb-4 w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="#E9D3E6" stroke-width="1.2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg>
+      <p class="font-cinzel text-[10px] tracking-[.4em] mb-3" style="color:var(--oro-c)">MESA DE REGALOS</p>
+      <p class="font-name italic text-base leading-relaxed text-white">El regalo más hermoso es tu presencia. Si deseas tener un detalle adicional conmigo, habrá un cofre en la recepción para tu lluvia de sobres.</p>
     </div>
   </div>
 </section>
 
 <!-- FOTOS 7, 8, 9 (GALERÍA) -->
-<section class="pt-4 pb-16 px-4 text-center relative overflow-hidden" style="background:#06241B">
-  <svg class="absolute sparkle" style="top:10%;right:8%;width:28px;color:#f6e27a" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+<section class="pt-4 pb-16 px-4 text-center relative overflow-hidden" style="background:#2A1228">
+  <svg class="absolute sparkle" style="top:10%;right:8%;width:28px;color:#E9D3E6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
   <p class="font-cursive text-4xl md:text-5xl gold-text mb-10 relative z-10" data-a="blur">Mi historia en tres instantes</p>
   <div class="grid grid-cols-3 gap-3 md:gap-8 max-w-3xl mx-auto items-start relative z-10">
     <div class="photo-oval shimmer" data-a="up" style="--d:0s;margin-top:28px"><img src="assets/7.jpg" alt="Montserrat" class="photo" loading="lazy"></div>
@@ -280,8 +288,8 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
 </section>
 
 <!-- CONFIRMACIÓN + PASE -->
-<section class="py-16 px-6 relative overflow-hidden" style="background:linear-gradient(180deg,#06241B,#0F4C3A)" id="confirmacion">
-  <svg class="absolute sparkle" style="top:6%;left:10%;width:26px;color:#f6e27a" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+<section class="py-16 px-6 relative overflow-hidden" style="background:linear-gradient(180deg,#2A1228,#4A2545)" id="confirmacion">
+  <svg class="absolute sparkle" style="top:6%;left:10%;width:26px;color:#E9D3E6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
   <div id="pase" class="relative z-10">
     <div class="ticket shimmer">
       <p class="font-cinzel text-[10px] tracking-[.45em]" style="color:var(--oro-o)">PASE DE ENTRADA</p>
@@ -307,18 +315,18 @@ h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
 </section>
 
 <!-- MURO -->
-<section class="py-16 px-6 pb-20 text-center relative overflow-hidden" style="background:linear-gradient(180deg,#0F4C3A,#0a3427 50%,#06241B)">
-  <svg class="absolute sparkle" style="top:8%;right:12%;width:26px;color:#f6e27a" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+<section class="py-16 px-6 pb-20 text-center relative overflow-hidden" style="background:linear-gradient(180deg,#4A2545,#351a31 50%,#2A1228)">
+  <svg class="absolute sparkle" style="top:8%;right:12%;width:26px;color:#E9D3E6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
   <div class="flex justify-center w-full mb-8" data-a="blur"><h2 class="font-cursive text-5xl gold-text mx-auto">Muro de Deseos</h2></div>
   <div class="max-w-2xl mx-auto space-y-4" data-a="up">
-    <textarea id="muro-mensaje" placeholder="Déjale un mensaje lindo a Montserrat..." class="w-full h-40 p-8 rounded-3xl outline-none italic resize-none" style="background:var(--marfil);border:1px solid rgba(212,175,55,.4);color:var(--texto)"></textarea>
-    <input type="text" id="muro-nombre" placeholder="Tu nombre" class="w-full p-4 rounded-2xl outline-none" style="background:var(--marfil);border:1px solid rgba(212,175,55,.4);color:var(--texto)">
+    <textarea id="muro-mensaje" placeholder="Déjale un mensaje lindo a Montserrat..." class="w-full h-40 p-8 rounded-3xl outline-none italic resize-none" style="background:var(--marfil);border:1px solid rgba(165,136,159,.5);color:var(--texto)"></textarea>
+    <input type="text" id="muro-nombre" placeholder="Tu nombre" class="w-full p-4 rounded-2xl outline-none" style="background:var(--marfil);border:1px solid rgba(165,136,159,.5);color:var(--texto)">
     <button onclick="enviarDeseo()" id="btn-muro" class="px-12 py-4 rounded-full font-bold text-[10px] tracking-widest" style="border:2px solid var(--oro);color:var(--oro-c)">PUBLICAR MENSAJE</button>
   </div>
 </section>
 <!-- FOTO 10 (CIERRE) -->
-<div class="photo-wide" style="--bg:#06241B"><div class="photo-tall" data-a="blur"><div class="box"><img src="assets/10.jpg" alt="Montserrat" class="photo" loading="lazy"><div class="cap"><p class="font-cursive gold-text" style="font-size:clamp(2.6rem,11vw,4rem)">¡Te espero!</p></div></div></div></div>
-<footer class="py-10 text-center text-[9px] tracking-[.5em]" style="background:#041a14;color:rgba(246,226,122,.6)">INVYTIA PLATINUM EXPERIENCE</footer>
+<div class="photo-wide" style="--bg:#2A1228"><div class="photo-tall" data-a="blur"><div class="box"><img src="assets/10.jpg" alt="Montserrat" class="photo" loading="lazy"><div class="cap"><p class="font-cursive gold-text" style="font-size:clamp(2.6rem,11vw,4rem)">¡Te espero!</p></div></div></div></div>
+<footer class="py-10 text-center text-[9px] tracking-[.5em]" style="background:#1c0b1a;color:rgba(233,211,230,.6)">INVYTIA PLATINUM EXPERIENCE</footer>
 </main>
 
 <script>
@@ -340,7 +348,7 @@ function toggleAsist(){if(PASES>0)$('asist-wrap').classList.toggle('hidden',$('r
 /* BRILLOS */
 const cv=$('glitter'),cx=cv.getContext('2d');let W,H,parts=[];
 function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight}addEventListener('resize',resize);resize();
-const COLORS=['#fff6c4','#f6e27a','#d4af37','#e3efe8','#9CC5B2'];
+const COLORS=['#ffffff','#E9D3E6','#C8A2E0','#F2A7C3','#A5889F'];
 function star(x,y,r,rot){cx.save();cx.translate(x,y);cx.rotate(rot);cx.beginPath();for(let i=0;i<4;i++){cx.lineTo(0,-r);cx.rotate(Math.PI/4);cx.lineTo(0,-r*.28);cx.rotate(Math.PI/4)}cx.closePath();cx.fill();cx.restore()}
 function spawn(b,x,y){parts.push({x:b?x:Math.random()*W,y:b?y:-10,r:Math.random()*5+2,c:COLORS[Math.random()*COLORS.length|0],vx:b?(Math.random()-.5)*14:(Math.random()-.5)*.6,vy:b?(Math.random()-.8)*12:Math.random()*.9+.3,rot:Math.random()*6,vr:(Math.random()-.5)*.05,tw:Math.random()*6,life:b?120+Math.random()*60:9999,burst:b})}
 (function loop(){cx.clearRect(0,0,W,H);if(parts.length<70&&Math.random()<.25)spawn(false);
